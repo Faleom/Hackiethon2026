@@ -1,0 +1,60 @@
+{
+  "stats": {
+    "money": 250,
+    "stress": 0,
+    "urge": 0,
+    "self_control": 100,
+    "awareness": 100
+  },
+  "history": [
+    {
+      "risk_type": "loss_chasing",
+      "location": "Flashing betting terminal",
+      "choice": "Pause and check your balance",
+      "result": "You break the streak of panic and give yourself space to think clearly."
+    },
+    {
+      "risk_type": "loss_chasing",
+      "location": "Flashing betting terminal",
+      "choice": "Pause and check your balance",
+      "result": "You break the streak of panic and give yourself space to think clearly."
+    },
+    {
+      "risk_type": "loss_chasing",
+      "location": "Flashing betting terminal",
+      "choice": "Pause and check your balance",
+      "result": "You break the streak of panic and give yourself space to think clearly."
+    },
+    {
+      "risk_type": "loss_chasing",
+      "location": "Flashing betting terminal",
+      "choice": "Pause and check your balance",
+      "result": "You break the streak of panic and give yourself space to think clearly."
+    },
+    {
+      "risk_type": "loss_chasing",
+      "location": "Flashing betting terminal",
+      "choice": "Pause and check your balance",
+      "result": "You break the streak of panic and give yourself space to think clearly."
+    },
+    {
+      "risk_type": "loss_chasing",
+      "location": "Flashing betting terminal",
+      "choice": "Pause and check your balance",
+      "result": "You break the streak of panic and give yourself space to think clearly."
+    },
+    {
+      "risk_type": "loss_chasing",
+      "location": "Flashing betting terminal",
+      "choice": "Pause and check your balance",
+      "result": "You break the streak of panic and give yourself space to think clearly."
+    },
+    {
+      "risk_type": "loss_chasing",
+      "location": "Flashing betting terminal",
+      "choice": "Pause and check your balance",
+      "result": "You break the streak of panic and give yourself space to think clearly."
+    }
+  ],
+  "status_text": "Wallet is already full at $250."
+}
